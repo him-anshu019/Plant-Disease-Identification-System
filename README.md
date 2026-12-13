@@ -188,8 +188,3 @@ Tomato Septoria leaf spot (recall 0.83) and Tomato Leaf Mold (recall 0.83). Most
 - Move `users.json` to SQLite/PostgreSQL
 - Add automated tests for the prediction function
 
----
-
-## Author
-
-Himanshu — built as part of a data science / ML portfolio for software engineering roles.
