@@ -1,0 +1,24 @@
+# Secrets / environment
+.env
+
+# Real user data - never commit real credentials
+users.json
+
+# Note: the model (about 30 MB) IS committed so the app works after cloning.
+# GitHub only rejects files over 100 MB.
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Training data and temporary files (created by train_model_v2.ipynb, several GB)
+PlantVillage-Dataset/
+work/
+models/backup_v1/
+.ipynb_checkpoints/

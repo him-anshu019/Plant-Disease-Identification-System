@@ -1,0 +1,27 @@
+{
+  "test_accuracy_percent": 95.31,
+  "test_loss": 0.1432,
+  "num_classes": 39,
+  "images": {
+    "train": 39163,
+    "validation": 8392,
+    "test": 8393,
+    "train_composites": 0,
+    "test_composites": 0
+  },
+  "not_a_leaf_photos_total": 1643,
+  "non_leaf_rejected_percent": 98.8,
+  "real_leaf_wrongly_rejected_percent": 0.02,
+  "natural_background_test_accuracy_percent": null,
+  "temperature": 0.94,
+  "ece_before": 0.0034,
+  "ece_after": 0.0035,
+  "confidence_threshold_percent": 55,
+  "image_size": [
+    160,
+    160
+  ],
+  "epochs_run": 10,
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.15.1"
+}

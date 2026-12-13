@@ -1,0 +1,6 @@
+# Everything the app needs, plus the extra packages for training in Jupyter (Anaconda, Python 3.13)
+-r requirements.txt
+scikit-learn==1.9.1
+matplotlib==3.10.9
+scipy==1.17.1
+notebook==7.5.8

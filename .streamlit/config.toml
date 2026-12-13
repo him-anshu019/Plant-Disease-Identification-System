@@ -1,0 +1,10 @@
+[theme]
+base = "dark"
+primaryColor = "#43a047"
+
+[server]
+maxUploadSize = 8            # MB
+enableStaticServing = true   # serves the static/ folder (background photos)
+
+[client]
+toolbarMode = "minimal"      # hides the Deploy button
