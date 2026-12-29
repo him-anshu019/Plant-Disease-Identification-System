@@ -1,6 +1,6 @@
-**Live Demo:** [Open Plant Disease Identification App](https://plant-disease-identification-system-nshu.streamlit.app)
-
 # 🌿 Plant Disease Identification (Streamlit)
+
+**Live Demo:** [Open Plant Disease Identification App](https://plant-disease-identification-system-nshu.streamlit.app)
 
 A Streamlit web app that identifies plant leaf diseases from a photo using a trained
 Keras/TensorFlow (EfficientNetB0) image classification model. It returns the disease name,
